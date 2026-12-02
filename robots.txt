@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vjcpestcontrol.com/sitemap.xml
